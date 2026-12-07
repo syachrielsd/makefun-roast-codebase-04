@@ -1,0 +1,1 @@
+The migration is named final_final_v2, it drops the users table, and nobody rolls it back at 2am because the backup is a screenshot.
